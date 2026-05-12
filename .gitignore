@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+ENV/
+
+# stuff 
+statlearn_roadmap.md
+
+# Python caches
+__pycache__/
+.pytest_cache
+*.py[cod]
+
+# OS files
+.DS_Store
