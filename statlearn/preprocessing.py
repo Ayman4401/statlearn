@@ -1,25 +1,4 @@
 
-"""
-class StandardScaler:
-    # attributs que tu vas stocker après fit :
-    self.mean_   ← vecteur de moyennes, une par colonne
-    self.std_    ← vecteur d'écarts-types, une par colonne
-
-    def fit(self, X):
-        # calculer mean_ et std_ avec numpy
-        # retourner self
-
-    def transform(self, X):
-        # utiliser mean_ et std_ déjà calculés
-        # appliquer la formule et retourner X transformé
-
-    def fit_transform(self, X):
-        # appeler self.fit(X) puis self.transform(X)
-
-    def inverse_transform(self, X):
-        # appliquer la formule inverse
-
-"""
 import numpy as np 
 
 class StandardScaler:

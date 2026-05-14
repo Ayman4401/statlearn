@@ -3,7 +3,7 @@ venv/
 ENV/
 
 # stuff 
-statlearn_roadmap.md
+stuff
 
 # Python caches
 __pycache__/
