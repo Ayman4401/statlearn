@@ -8,7 +8,7 @@ def mse(y_true: np.ndarray, y_pred: np.ndarray) -> float:
 
 def rmse(y_true: np.ndarray, y_pred: np.ndarray) -> float: 
     MSE = mse(y_pred , y_pred)
-    RMSE = np.sqrt(MSE)
+    return np.sqrt(MSE)
 
 
 def mae(y_true: np.ndarray, y_pred: np.ndarray) -> float: 
@@ -18,11 +18,12 @@ def mae(y_true: np.ndarray, y_pred: np.ndarray) -> float:
      
 
 def r_squared(y_true: np.ndarray, y_pred: np.ndarray ) -> float: 
-    SCE = np.sum((y_pred - np.mean(y_true))**2)
-    SCT = np.sum((y_true - np.mean(y_pred))**2)
+    scr = np.sum((y_true - y_pred) ** 2)
+    sct = np.sum((y_true - np.mean(y_true)) ** 2)
 
-    r_squared = SCE / SCT 
-    return r_squared
+    if sct == 0: return 0.0  
+           
+    return float(1.0 - (scr / sct))
 
 def cross_validate(
     model,

@@ -3,6 +3,7 @@ from typing import Literal
 from .base import BaseEstimator
 from .preprocessing import StandardScaler
 from .optimizers import GradientDescent  
+from .metrics import * 
 
 
 class LinearRegression(BaseEstimator): 
@@ -40,9 +41,19 @@ class LinearRegression(BaseEstimator):
         return prediction 
 
     # TODO : finish both functions 
-    def score()-> dict: 
-        pass 
-    
+    def score(self , X : np.ndarray , y : np.ndarray)-> dict: 
+        y_pred = self.predict(X)
+
+        r2 = r_squared(y , y_pred)
+        MSE = mse(y , y_pred)
+        MAE = mae(y , y_pred)
+
+        return { 
+        "R2": r2,
+        "MAE": MAE,
+        "MSE": MSE
+    }
+            
     def summary() -> None : 
         pass 
 
