@@ -1,14 +1,13 @@
-# Virtual Environment
-venv/
-ENV/
-
-# stuff 
-stuff
-
-# Python caches
 __pycache__/
-.pytest_cache
 *.py[cod]
-
-# OS files
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.vscode/
+.idea/
 .DS_Store
