@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "statlearn"
+description = "Linear models written from scratch with NumPy"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pandas", "scikit-learn>=1.4", "ruff"]
+
+[tool.setuptools]
+packages = ["statlearn"]
+
+[tool.setuptools.dynamic]
+version = { attr = "statlearn.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
